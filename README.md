@@ -110,7 +110,6 @@ ReadmeForge/
 ├── public/              # Static assets
 ├── src/                 # Main React source code
 ├── .gitignore           # Git ignored files
-├── eslint.config.js     # ESLint configuration
 ├── index.html           # Root HTML template
 ├── package.json         # Project dependencies and scripts
 ├── package-lock.json    # Locked dependency versions
